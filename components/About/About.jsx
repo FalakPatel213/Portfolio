@@ -39,7 +39,7 @@ function About() {
 
                         <div className="flex justify-center my-6">
                             <a
-                                href="/public/Resume.pdf"
+                                href="/Resume.pdf"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="bg-gray-900 text-white px-6 py-3 rounded-lg font-medium border border-gray-900 hover:bg-white hover:text-gray-900 transition-all duration-300"
