@@ -14,8 +14,7 @@ function Home() {
                         </h1>
 
                         <p className="text-base sm:text-lg text-gray-600 leading-7">
-                            B.E. Computer Science & Engineering student at GTU, interested in building
-                            responsive web applications and practical software solutions.
+                            B.E. Computer Science & Engineering student at GTU, interested in Data Science and Visualization, Data Analysis and Building responsive Web Applications and Practical software solutions.
                         </p>
 
                         <Link
@@ -47,7 +46,8 @@ function Home() {
             </div>
 
             <h2 className="text-center text-lg sm:text-2xl md:text-3xl lg:text-4xl px-4 py-8 sm:py-10 font-medium leading-relaxed break-words">
-                ReactJS • JavaScript • Python • Java • C • SQL
+                ReactJS • JavaScript • Python • Java • C • SQL <br />
+                Numpy • Pandas • Matplotlib • Seaborn • Scikit-learn
             </h2>
         </main>
     );

@@ -19,7 +19,7 @@ function Footer() {
                             </div>
                         </Link>
                         <p className="mt-4 text-sm leading-6 text-gray-500">
-                            B.E. CSE student at GTU interested in web development, software projects, and learning new technologies.
+                            Computer Science undergraduate passionate about Data Analytics, and Machine Learning, Software Development, Web Development. Turning ideas into practical solutions through code, creativity, and continuous learning.
                         </p>
                     </div>
 
