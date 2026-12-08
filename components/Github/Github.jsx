@@ -72,11 +72,25 @@ function Github() {
                                 {repo.description || 'No description available.'}
                             </p>
 
+
+
                             <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-gray-500">
                                 {repo.language && <span>{repo.language}</span>}
                                 <span>★ {repo.stargazers_count}</span>
                                 <span>⑂ {repo.forks_count}</span>
                             </div>
+
+                            {repo.homepage && (
+                                <a
+                                    href={repo.homepage}
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    className="inline-block mt-5 text-white bg-orange-700 hover:bg-orange-800 font-medium rounded-lg text-sm px-5 py-2.5"
+                                >
+                                    Live Demo
+                                </a>
+                            )}
+
                         </a>
                     ))}
                 </div>
