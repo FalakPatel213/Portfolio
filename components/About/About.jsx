@@ -36,17 +36,6 @@ function About() {
                         <p className="mt-4 text-sm sm:text-base leading-7 text-gray-600">
                             I'm always eager to explore emerging technologies, strengthen my technical expertise, and contribute to meaningful projects that create real-world impact.
                         </p>
-
-                        <div className="flex justify-center my-6">
-                            <a
-                                href="/Resume.pdf"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="bg-gray-900 text-white px-6 py-3 rounded-lg font-medium border border-gray-900 hover:bg-white hover:text-gray-900 transition-all duration-300"
-                            >
-                                View Resume
-                            </a>
-                        </div>
                     </div>
                 </div>
                 <div className="p-6 md:p-8">
